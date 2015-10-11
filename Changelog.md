@@ -1,8 +1,8 @@
-* ====R1====
-Initial Build 
-Features listed on feature page
+ ====R1====
+* Initial Build 
+* Features listed on feature page
 
-* ====R2====
+ ====R2====
 1. Dynamic FSync
 2. ThunderCharge Control from Varun Chitre
 3. Added Darkness governor
