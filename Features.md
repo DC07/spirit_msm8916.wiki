@@ -2,6 +2,12 @@
 * CAF Patches by @Abhinav Jhanwar 
 * Governors: stock for now
 * Hotplug: ThunderPlug 2.5
+* Dynamic FSync
+* ThunderCharge Control from Varun Chitre
+* Added Darkness governor
+* -OFast flags for more opt
+* Arch Power
+* vegas tcp tweak
 * KCAL Driver by savoca
 * Powersuspend by faux123
 * FRandom module
