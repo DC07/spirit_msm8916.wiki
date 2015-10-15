@@ -11,8 +11,8 @@
 6. vegas tcp tweak
 7. Removed wlan.ko which was accidentally added
 
-===R3====
-1. New build script
-2. SWAP Support.
-3. NTFS/F2FS File System Support.
-4. Kill some log spam
+====R3====
+* New build script
+* SWAP Support.
+* NTFS/F2FS File System Support.
+* Kill some log spam
