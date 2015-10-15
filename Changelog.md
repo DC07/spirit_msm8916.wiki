@@ -13,6 +13,7 @@
 
 ====R3====
 * New build script
+* New changelog script
 * SWAP Support.
 * NTFS/F2FS File System Support.
 * Kill some log spam
