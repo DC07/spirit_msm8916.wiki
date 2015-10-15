@@ -10,13 +10,13 @@ r1
 ***
 
 r2
-1. Dynamic FSync
-2. ThunderCharge Control from Varun Chitre
-3. Added Darkness governor
-4. -OFast flags for more opt
-5. Arch Power
-6. vegas tcp tweak
-7. Removed wlan.ko which was accidentally added
+* Dynamic FSync
+* ThunderCharge Control from Varun Chitre
+* Added Darkness governor
+* -OFast flags for more opt
+* Arch Power
+* vegas tcp tweak
+* Removed wlan.ko which was accidentally added
 
 ***
 
