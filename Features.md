@@ -9,6 +9,9 @@
 * Arch Power
 * vegas tcp tweak
 * KCAL Driver by savoca
+* F2FS/NTFS Support
+* SWAP Supoort
+* Kill some logspam
 * Powersuspend by faux123
 * FRandom module
 * Advanced TCP Congestion
